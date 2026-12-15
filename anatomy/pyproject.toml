@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minharness"
+version = "0.1.0"
+description = "Agent harness anatomy: the 12 parts of an agent harness, one small Python module each."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["jsonschema>=4.23"]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=2.21"]
+dev = ["pytest>=9.0"]
+
+[project.scripts]
+minharness = "minharness.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+minharness = ["demo_workspace/*", "demo_workspace/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
