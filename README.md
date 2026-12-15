@@ -12,6 +12,8 @@ Bring your choice of cloud or local models. Set permissions for your agents and 
 
 > This README mainly covers the **OpenWorker Desktop App**. For SDK setup, examples and architecture, see the [**OpenWorker harness SDK README**](harness/README.md).
 
+> **Learning how a harness works?** [`anatomy/`](anatomy/README.md) explains 12 core agent-harness terms in plain words, with a small runnable Python harness (one module per term) and pointers to where each term lives in this repository's code.
+
 ## WorkerBots terminal
 
 Start a project team with `workerbots`, or use `workerbots solo` for a direct coding chat. See the [WorkerBots setup and commands](workerbots/README.md).
